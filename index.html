@@ -81,6 +81,22 @@
             <p class="text-xs mt-4 opacity-70">*Klik untuk membuka</p>
         </div>
     </div>
+    <!-- ==================== JAVASCRIPT SECTION ==================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const btnOpen = document.getElementById('btn-open-invitation');
+            const coverScreen = document.getElementById('cover-screen');
+            const body = document.body;
+
+            btnOpen.addEventListener('click', () => {
+                // 1. Tambahkan class hide-cover untuk menggeser cover ke atas (animasi CSS)
+                coverScreen.classList.add('hide-cover');
+                
+                // 2. Kembalikan fungsi scroll pada halaman agar konten bisa dilihat
+                body.style.overflowY = 'auto';
+            });
+        });
+    </script>
 
     <!-- ==================== MAIN CONTENT SECTION ==================== -->
     <main class="main-content">
@@ -200,22 +216,7 @@
 
     </main>
 
-    <!-- ==================== JAVASCRIPT SECTION ==================== -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const btnOpen = document.getElementById('btn-open-invitation');
-            const coverScreen = document.getElementById('cover-screen');
-            const body = document.body;
-
-            btnOpen.addEventListener('click', () => {
-                // 1. Tambahkan class hide-cover untuk menggeser cover ke atas (animasi CSS)
-                coverScreen.classList.add('hide-cover');
-                
-                // 2. Kembalikan fungsi scroll pada halaman agar konten bisa dilihat
-                body.style.overflowY = 'auto';
-            });
-        });
-    </script>
+    
     <script src="js/tamu.js"></script>
 </body>
 </html>
